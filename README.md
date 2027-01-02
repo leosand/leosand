@@ -40,6 +40,7 @@ I design and ship **small, focused products with an agentic-first approach**: lo
 
 | Repository | Description | Stack / License |
 |---|---|---|
+| [**leosand**](https://github.com/leosand/leosand) | My GitHub profile | JavaScript · No license declared |
 | [**flng-operations-analytics**](https://github.com/leosand/flng-operations-analytics) | Plateforme Python d'analyse des fenêtres météo optimales pour les opérations de transfert de GNL sur plateformes FLNG — dashboard Streamlit, données météo temps réel, trafic AIS et scores de sécurité OCIMF. | Python · MIT |
 | [**forex-api-project**](https://github.com/leosand/forex-api-project) | Projet de suivi des taux de change Forex et indices boursiers en temps réel | Python · MIT |
 | [**Crew_leoblogger**](https://github.com/leosand/Crew_leoblogger) | CrewAI multi-agent crew that researches satellite constellations for LLM training and produces ready-to-publish Markdown blog articles, with DeepSeek API integration. | Python · MIT |
@@ -51,7 +52,6 @@ I design and ship **small, focused products with an agentic-first approach**: lo
 | [**DroneCAD**](https://github.com/leosand/DroneCAD) | Humanoid agentic prototyping stack - Blender + FreeCAD + ROS 2 Jazzy + Gazebo Harmonic + MCP, local model gpt-oss:20b (Windows/WSL2/Docker). | Python · No license declared |
 | [**open-housat**](https://github.com/leosand/open-housat) | Open Housat project | HTML · No license declared |
 | [**CamGeo**](https://github.com/leosand/CamGeo) | Open, AI-ready geospatial datasets and land use / land cover maps for Cameroon. Code: Apache-2.0. Data: CC-BY-4.0. | JavaScript · Apache-2.0 |
-| [**leosand**](https://github.com/leosand/leosand) | My GitHub profile | JavaScript · No license declared |
 
 <!-- public-projects:end -->
 
